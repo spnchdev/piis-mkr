@@ -1,0 +1,7 @@
+# Sample dataset for Simple Linear Regression
+# Format: x y (whitespace-separated, one point per line)
+1 2.1
+2 3.9
+3 6.2
+4 7.8
+5 10.1
